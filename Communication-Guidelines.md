@@ -8,3 +8,4 @@ AGREED UPON MVP
 Pain Points - verbal check ins 
 15 minute 'break point' for help from Erin/John
 8 am team stand up
+garden path issues 'garden path' 
