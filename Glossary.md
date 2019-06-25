@@ -19,3 +19,4 @@
 * createCards: function to create cards
 * card: variable
 * renderCards: function to render cards on the screen
+* container = 
